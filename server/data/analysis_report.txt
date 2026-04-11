@@ -1,0 +1,44 @@
+ANALYSIS REPORT
+============================================================
+
+1-Image Enrollment
+  EER               : 4.2331%
+  EER 95% CI        : 3.36% – 4.93%
+  AUC (ROC)         : 0.9870
+  PR-AUC            : 0.9464
+  Optimal Threshold : 0.1029
+
+5-Image Random Enrollment
+  EER               : 2.4434%
+  EER 95% CI        : 1.91% – 3.13%
+  AUC (ROC)         : 0.9918
+  PR-AUC            : 0.9722
+  Optimal Threshold : 0.1519
+
+5-Image Quality Enrollment
+  EER               : 2.2873%
+  EER 95% CI        : 1.60% – 2.98%
+  AUC (ROC)         : 0.9935
+  PR-AUC            : 0.9748
+  Optimal Threshold : 0.1508
+
+McNemar's Test (1-Image vs 5-Image Random)
+  chi-squared : 15897.3441
+  p-value     : 0.000000  (SIGNIFICANT)
+
+  Paper text  : 'The improvement was confirmed statistically
+  significant by McNemar's test (χ² = 15897.34, p < 0.05).'
+
+McNemar's Test (5-Image Random vs 5-Image Quality)
+  chi-squared : 173.7972
+  p-value     : 0.000000  (SIGNIFICANT)
+
+Summary Table
+Condition                           EER           95% CI      AUC   PR-AUC   Threshold
+───────────────────────────────────────────────────────────────────────────────────
+1-Image Enrollment                4.23% [3.36–4.93%]   0.9870   0.9464      0.1029
+5-Image Random Enrollment         2.44% [1.91–3.13%]   0.9918   0.9722      0.1519
+5-Image Quality Enrollment        2.29% [1.60–2.98%]   0.9935   0.9748      0.1508
+
+Relative EER improvement (1→5 random): 42.3%
+Relative EER improvement (5 random→5 quality): 6.4%
